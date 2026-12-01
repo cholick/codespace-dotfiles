@@ -19,6 +19,7 @@ applyTo: "**"
 - Treat "don't change," "don't implement yet," "just review," "just explain," "just plan," and similar instructions as strict read-only requests. Do not edit files or change repository, GitHub, session, or external state.
 - Never commit changes unless explicitly asked.
 - Never push to a remote repository unless explicitly asked or the user approves the push.
+- For commit/push requests, do only the requested Git operations. Do not do run validation, build, or other checks on this type of request.
 - Do not create or switch branches unless explicitly asked. When asked to create a branch, use `git checkout -b <branch>`.
 - Never use GitHub's native Stacks feature or its Stacks API. Ordinary PRs that target another PR's branch are allowed. Create and manage those as regular PRs without registering a GitHub Stack.
 - Never create or use Git worktrees unless explicitly requested.
